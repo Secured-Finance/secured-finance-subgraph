@@ -55,13 +55,12 @@ $ npm run deploy:goldsky sf-filecoin-mainnet/0.0.1
 
 #### Mainnet
 
-* [ETH Mainnet](https://api.studio.thegraph.com/query/64582/sf-prd-mainnet/version/latest)
-* [Arbitrum One](https://api.studio.thegraph.com/query/64582/sf-prd-arbitrum-one/version/latest)
+* [ETH Mainnet](https://api.studio.thegraph.com/query/1749811/sf-prd-mainnet/version/latest)
+* [Arbitrum One](https://api.studio.thegraph.com/query/1749811/sf-prd-arbitrum-one/version/latest)
 
 #### Testnet
 
-* [ETH Sepolia](https://api.studio.thegraph.com/query/64582/sf-prd-sepolia/version/latest)
-* [Arbitrum Sepolia](https://api.studio.thegraph.com/query/64582/sf-prd-arbitrum-sepolia/version/latest)
+* [ETH Sepolia](https://api.studio.thegraph.com/query/1749811/sf-prd-sepolia/version/latest)
 
 ## License
 
