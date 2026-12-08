@@ -6,7 +6,8 @@ on:
 jobs:
   checks-pr:
     name: Validate Pull Request
-    runs-on: ubuntu-latest
+    # Pinned: graph-cli's matchstick binary only supports Ubuntu 22/24 (fails on 26 with "Unsupported platform")
+    runs-on: ubuntu-24.04
     if: github.actor != 'secured-finance-machine-user[bot]'
 
     steps:
